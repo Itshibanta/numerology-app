@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 2 en 2026, Patience et Coopération | Numérologie
-description: Vous vivez une année personnelle 2 en 2026 ? Une année de gestation, de relations et de patience, où les choses mûrissent en douceur plutôt que dans l'action. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 2 en 2027, Patience et Coopération | Numérologie
+description: Vous vivez une année personnelle 2 en 2027 ? Une année de gestation, de relations et de patience, où les choses mûrissent en douceur plutôt que dans l'action. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-2/
 ---
 
@@ -13,6 +13,12 @@ Une année de gestation, de relations et de patience, où les choses mûrissent 
 L'année personnelle 2 succède à l'élan de l'année 1. Après avoir planté, il faut maintenant laisser germer. C'est une année de patience, de coopération et de développement des relations. L'énergie est plus douce, plus réceptive, plus intérieure.
 
 Ce n'est pas une année de grandes manifestations spectaculaires, mais de maturation discrète. Les choses avancent en coulisses. Votre rôle est d'être patient, diplomate, attentif aux autres et à vos émotions. Forcer le rythme serait contre-productif.
+
+## Votre année personnelle 2 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Vous recevez donc une double dose de 2 : c'est une année de liens et de patience, où il faut aussi veiller à ne pas vous effacer.
+
+Exemple : pour une naissance le 5 avril, 5 + 4 + 2 + 0 + 2 + 7 = 20, puis 2 + 0 = 2. Autre repère : si vous étiez en année 1 en 2026, vous passez en année 2 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 2
 

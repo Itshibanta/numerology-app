@@ -144,7 +144,7 @@ L'analyse numérologique la plus complète disponible en ligne
 
 - Cycles de vie & Pinnacles
 
-- Année personnelle 2026
+- Année personnelle 2027
 
 - Rédaction par une numératrice certifiée
 

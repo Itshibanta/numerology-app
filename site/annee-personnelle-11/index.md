@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 11 en 2026, Intuition et Révélations | Numérologie
-description: Vous vivez une année personnelle 11 (nombre maître) en 2026 ? Une année maître où l'intuition, la sensibilité et les révélations intérieures atteignent une intensité exceptionnelle. Ce qui est favorisé, les pièges, l'amour, le travail et nos conseils.
+title: Année Personnelle 11 en 2027, Intuition et Révélations | Numérologie
+description: Vous vivez une année personnelle 11 (nombre maître) en 2027 ? Une année maître où l'intuition, la sensibilité et les révélations intérieures atteignent une intensité exceptionnelle. Ce qui est favorisé, les pièges, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-11/
 ---
 
@@ -13,6 +13,12 @@ Une année maître où l'intuition, la sensibilité et les révélations intéri
 L'année personnelle 11 est une année maître : une version amplifiée et spiritualisée de l'année 2. Elle survient lorsque le calcul de votre année personnelle aboutit à 11. C'est une année de forte intuition, de sensibilité accrue et de révélations intérieures, un moment où l'invisible se fait plus présent dans votre vie.
 
 Cette année n'est pas tournée vers l'action extérieure spectaculaire, mais vers l'éveil intérieur, les rencontres signifiantes et les prises de conscience profondes. Votre antenne est particulièrement ouverte : écoutez vos intuitions, elles seront étonnamment justes. C'est aussi une année nerveusement intense, qui demande de l'ancrage et du repos.
+
+## Votre année personnelle 11 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Votre 11 résonne directement avec celui de l'année : intuition et sensibilité sont amplifiées des deux côtés. Prévoyez des temps calmes, et distinguez ce que vous ressentez de ce que vous supposez.
+
+Exemple : pour une naissance le 9 septembre, 9 + 9 + 2 + 0 + 2 + 7 = 29, puis 2 + 9 = 11. On s'arrête là pour conserver le nombre maître. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 11
 

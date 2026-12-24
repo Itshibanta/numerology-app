@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 1 en 2026, Nouveau Départ | Numérologie
-description: Vous vivez une année personnelle 1 en 2026 ? Une année de commencements, d'initiative et de graines plantées pour les neuf années à venir. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 1 en 2027, Nouveau Départ | Numérologie
+description: Vous vivez une année personnelle 1 en 2027 ? Une année de commencements, d'initiative et de graines plantées pour les neuf années à venir. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-1/
 ---
 
@@ -13,6 +13,12 @@ Une année de commencements, d'initiative et de graines plantées pour les neuf 
 L'année personnelle 1 ouvre un tout nouveau cycle de neuf ans. C'est l'année des commencements, des décisions fondatrices, des graines que vous plantez et qui détermineront la récolte des années suivantes. L'énergie est tournée vers l'avant, vers l'action et l'affirmation de soi.
 
 Après l'achèvement de l'année 9 précédente, vous repartez de zéro avec une page blanche. C'est le moment d'oser, de lancer, d'initier, un projet, une relation, une orientation, une nouvelle version de vous-même. Ce que vous mettez en mouvement maintenant porte une charge particulière.
+
+## Votre année personnelle 1 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Dans ce climat, vous voulez lancer quand le monde invite à composer. Cherchez des alliés plutôt qu'un passage en force : un projet démarré à plusieurs tiendra mieux.
+
+Exemple : pour une naissance le 14 mars, 1 + 4 + 3 + 2 + 0 + 2 + 7 = 19, puis 1 + 9 = 10, puis 1 + 0 = 1. Autre repère : si vous étiez en année 9 en 2026, vous passez en année 1 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 1
 

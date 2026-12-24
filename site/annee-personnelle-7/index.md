@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 7 en 2026, Introspection et Spiritualité | Numérologie
-description: Vous vivez une année personnelle 7 en 2026 ? Une année de retrait, de réflexion et d'approfondissement intérieur, où l'on ralentit pour mieux comprendre. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 7 en 2027, Introspection et Spiritualité | Numérologie
+description: Vous vivez une année personnelle 7 en 2027 ? Une année de retrait, de réflexion et d'approfondissement intérieur, où l'on ralentit pour mieux comprendre. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-7/
 ---
 
@@ -13,6 +13,12 @@ Une année de retrait, de réflexion et d'approfondissement intérieur, où l'on
 L'année personnelle 7 est une année d'intériorité et de réflexion. Après l'investissement affectif de l'année 6, l'énergie se tourne vers l'intérieur. C'est une année de pause, d'analyse, de quête de sens et de ressourcement.
 
 Ce n'est pas une année de manifestation extérieure spectaculaire, mais de maturation silencieuse. Les décisions les plus importantes se prennent dans le calme. C'est le moment d'apprendre, d'approfondir, de méditer, de faire le point. La solitude choisie est féconde.
+
+## Votre année personnelle 7 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Votre besoin de recul rejoint l'intuition du 11 : c'est une bonne année pour étudier, comprendre et faire le point.
+
+Exemple : pour une naissance le 20 mars, 2 + 0 + 3 + 2 + 0 + 2 + 7 = 16, puis 1 + 6 = 7. Autre repère : si vous étiez en année 6 en 2026, vous passez en année 7 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 7
 

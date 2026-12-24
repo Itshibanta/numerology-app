@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 22 en 2026, Grande Construction | Numérologie
-description: Vous vivez une année personnelle 22 (nombre maître) en 2026 ? Une année maître pour bâtir quelque chose de grand et de durable, une version puissante et visionnaire de l'année 4. Ce qui est favorisé, les pièges, l'amour, le travail et nos conseils.
+title: Année Personnelle 22 en 2027, Grande Construction | Numérologie
+description: Vous vivez une année personnelle 22 (nombre maître) en 2027 ? Une année maître pour bâtir quelque chose de grand et de durable, une version puissante et visionnaire de l'année 4. Ce qui est favorisé, les pièges, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-22/
 ---
 
@@ -13,6 +13,12 @@ Une année maître pour bâtir quelque chose de grand et de durable, une version
 L'année personnelle 22 est une année maître : une version amplifiée de l'année 4, portée par une dimension visionnaire. Elle survient lorsque le calcul de votre année personnelle aboutit à 22. C'est une année exceptionnelle pour concrétiser un grand projet, poser les fondations d'une œuvre durable et matérialiser une vision ambitieuse.
 
 L'énergie est à la fois terrienne et élevée : vous pouvez bâtir du solide tout en voyant grand. C'est une année de travail intense et structurant, où les efforts fournis peuvent avoir un impact bien au-delà de votre cercle immédiat. La pression peut être forte, l'organisation et la persévérance sont vos meilleures alliées.
+
+## Votre année personnelle 22 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Le 22 pousse à bâtir grand, le climat du 2 rappelle qu'on ne bâtit pas seul : cherchez les bons partenaires avant d'accélérer.
+
+Exemple : pour une naissance le 9 février, 9 + 2 + 2 + 0 + 2 + 7 = 22. On s'arrête là pour conserver le nombre maître. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 22
 

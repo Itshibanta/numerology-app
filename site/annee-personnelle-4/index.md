@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 4 en 2026, Travail et Fondations | Numérologie
-description: Vous vivez une année personnelle 4 en 2026 ? Une année de construction, d'effort et de structuration, où l'on bâtit patiemment des bases solides et durables. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 4 en 2027, Travail et Fondations | Numérologie
+description: Vous vivez une année personnelle 4 en 2027 ? Une année de construction, d'effort et de structuration, où l'on bâtit patiemment des bases solides et durables. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-4/
 ---
 
@@ -13,6 +13,12 @@ Une année de construction, d'effort et de structuration, où l'on bâtit patiem
 L'année personnelle 4 est celle du travail et de la construction. Après la légèreté de l'année 3, place au sérieux, à l'organisation et à l'effort. C'est l'année où l'on bâtit des fondations solides pour l'avenir.
 
 L'énergie est terrienne, exigeante, structurante. Ce n'est pas l'année des facilités, mais celle des récompenses méritées. Le travail régulier, la discipline et la rigueur paient. Ce que vous construisez maintenant avec sérieux durera dans le temps.
+
+## Votre année personnelle 4 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Vous bâtissez pendant que les autres négocient : donnez un cadre clair à vos accords et à vos collaborations.
+
+Exemple : pour une naissance le 10 octobre, 1 + 0 + 1 + 0 + 2 + 0 + 2 + 7 = 13, puis 1 + 3 = 4. Autre repère : si vous étiez en année 3 en 2026, vous passez en année 4 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 4
 
