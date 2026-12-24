@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 9 en 2026, Achèvement et Bilan | Numérologie
-description: Vous vivez une année personnelle 9 en 2026 ? Une année de clôture, de bilan et de lâcher-prise, où l'on termine un cycle pour faire place au renouveau. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 9 en 2027, Achèvement et Bilan | Numérologie
+description: Vous vivez une année personnelle 9 en 2027 ? Une année de clôture, de bilan et de lâcher-prise, où l'on termine un cycle pour faire place au renouveau. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-9/
 ---
 
@@ -13,6 +13,12 @@ Une année de clôture, de bilan et de lâcher-prise, où l'on termine un cycle 
 L'année personnelle 9 clôt le cycle de neuf ans. C'est l'année des fins, des bilans et du lâcher-prise. Après la réussite de l'année 8, l'énergie invite à faire le tri, à terminer ce qui doit l'être et à libérer ce qui n'a plus sa place.
 
 Ce n'est pas une année pour lancer de grands nouveaux projets, ils appartiendront au cycle suivant. C'est une année pour récolter la sagesse de neuf années, pour pardonner, pour conclure, pour faire de la place. Ce que vous laissez partir maintenant libère votre avenir.
+
+## Votre année personnelle 9 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. C'est une année de bilan : le climat du 2 invite à clore les liens et les projets achevés, sans rancune si possible.
+
+Exemple : pour une naissance le 27 juillet, 2 + 7 + 7 + 2 + 0 + 2 + 7 = 27, puis 2 + 7 = 9. Autre repère : si vous étiez en année 8 en 2026, vous passez en année 9 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 9
 

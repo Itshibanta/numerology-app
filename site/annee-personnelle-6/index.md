@@ -1,6 +1,6 @@
 ---
-title: Année Personnelle 6 en 2026, Amour et Responsabilité | Numérologie
-description: Vous vivez une année personnelle 6 en 2026 ? Une année centrée sur la famille, l'amour, le foyer et les responsabilités, où le cœur et les liens prennent toute la place. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
+title: Année Personnelle 6 en 2027, Amour et Responsabilité | Numérologie
+description: Vous vivez une année personnelle 6 en 2027 ? Une année centrée sur la famille, l'amour, le foyer et les responsabilités, où le cœur et les liens prennent toute la place. Découvrez ce qui est favorisé, les pièges à éviter, l'amour, le travail et nos conseils.
 url: https://clesdesnombres.com/annee-personnelle-6/
 ---
 
@@ -13,6 +13,12 @@ Une année centrée sur la famille, l'amour, le foyer et les responsabilités, o
 L'année personnelle 6 place la famille, l'amour et la responsabilité au centre de votre vie. Après le mouvement de l'année 5, l'énergie revient vers le foyer, les relations proches et les engagements du cœur.
 
 C'est une année où les questions affectives, familiales et domestiques prennent de l'importance. On se rapproche, on s'engage, on prend soin. C'est aussi une année de responsabilités accrues, envers vos proches, votre foyer, ceux qui comptent sur vous.
+
+## Votre année personnelle 6 en 2027
+
+[L'année 2027 est une année universelle 11/2](https://clesdesnombres.com/blog-numerologique/annee-universelle-2027/) (2 + 0 + 2 + 7 = 11, puis 1 + 1 = 2) : un climat de coopération, de patience et d'écoute. Foyer et responsabilités passent devant, et le climat du 2 va dans le même sens : l'année est favorable aux liens familiaux et amoureux.
+
+Exemple : pour une naissance le 6 juillet, 6 + 7 + 2 + 0 + 2 + 7 = 24, puis 2 + 4 = 6. Autre repère : si vous étiez en année 5 en 2026, vous passez en année 6 en 2027. [Calculer mon année personnelle](https://clesdesnombres.com/signification-annee-personnelle/)
 
 ## Ce qui est favorisé en année personnelle 6
 
